@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Data Types</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DSA Notes</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="algorithms.html">Algorithms</a></li>
+                <li><a href="intro_cpp.html">C++ Intro</a></li>
+                <li><a href="data_types.html" class="active">Data Types</a></li>
+                <li><a href="operators.html">Operators</a></li>
+                <li><a href="conditionals.html">Conditionals</a></li>
+                <li><a href="loops.html">Loops</a></li>
+            </ul>
+            <button id="theme-toggler">Toggle Theme</button>
+        </div>
+    </nav>
+    
+    <main class="container page-content">
+        <header>
+            <h1>Data Types</h1>
+            <p class="subtitle">Understanding how data is stored and classified in C++.</p>
+        </header>
+
+        <section class="card">
+            <h2>Introduction and Explanation</h2>
+            <p>A data type specifies the type of data that a variable can hold. It defines the size of memory allocated for the variable, the range of values it can store, and the set of operations that can be applied to it. C++ is a <strong>statically-typed language</strong>, which means the data type of a variable must be declared before it is used and cannot be changed later.</p>
+        </section>
+        
+        <section class="card">
+            <h2>List of Data Types</h2>
+            <p>Data types in C++ are mainly divided into two groups:</p>
+            <ul>
+                <li><strong>Primary (or Primitive/Fundamental) Data Types:</strong> These are built-in types. Examples include `int`, `char`, `float`, `double`, `bool`, and `void`. Modifiers like `signed`, `unsigned`, `short`, and `long` can be used to alter their size/range.</li>
+                <li><strong>Secondary (or Derived/User-Defined) Data Types:</strong> These are created from the primary data types. Examples include Arrays, Pointers, Functions, Structures (`struct`), Unions, and Classes.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Explanation of Primary Data Types</h2>
+            
+            <h3>Integer (`int`)</h3>
+            <p>Used to store whole numbers without any decimal part. Modifiers can change its size.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">age</span> <span class="token operator">=</span> <span class="token number">30</span><span class="token punctuation">;</span>
+<span class="token type">short</span> <span class="token type">int</span> <span class="token variable">smallNum</span> <span class="token operator">=</span> <span class="token number">100</span><span class="token punctuation">;</span>
+<span class="token type">long</span> <span class="token type">int</span> <span class="token variable">largeNum</span> <span class="token operator">=</span> <span class="token number">1500000000</span><span class="token punctuation">;</span>
+<span class="token type">unsigned</span> <span class="token type">int</span> <span class="token variable">positiveOnly</span> <span class="token operator">=</span> <span class="token number">40000</span><span class="token punctuation">;</span>
+</code><button class="copy-btn">Copy</button></pre>
+
+            <h3>Floating-Point (`float` and `double`)</h3>
+            <p>Used to store numbers with a decimal part. `double` has higher precision (more decimal places) than `float`.</p>
+            <pre><code class="language-cpp"><span class="token type">float</span> <span class="token variable">pi</span> <span class="token operator">=</span> <span class="token number">3.14f</span><span class="token punctuation">;</span> <span class="token comment">// The 'f' suffix is important for floats</span>
+<span class="token type">double</span> <span class="token variable">gravity</span> <span class="token operator">=</span> <span class="token number">9.80665</span><span class="token punctuation">;</span>
+<span class="token type">long</span> <span class="token type">double</span> <span class="token variable">veryPrecise</span> <span class="token operator">=</span> <span class="token number">3.141592653589793238</span><span class="token punctuation">;</span>
+</code><button class="copy-btn">Copy</button></pre>
+
+            <h3>Character (`char`)</h3>
+            <p>Used to store a single character (letter, number, or symbol). The character is enclosed in single quotes `' '`.</p>
+            <pre><code class="language-cpp"><span class="token type">char</span> <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'A'</span><span class="token punctuation">;</span>
+<span class="token type">char</span> <span class="token variable">symbol</span> <span class="token operator">=</span> <span class="token string">'$'</span><span class="token punctuation">;</span>
+</code><button class="copy-btn">Copy</button></pre>
+            
+            <h3>Boolean (`bool`)</h3>
+            <p>Can only hold two values: `true` or `false`. It's used for logical operations.</p>
+            <pre><code class="language-cpp"><span class="token type">bool</span> <span class="token variable">isLoggedIn</span> <span class="token operator">=</span> <span class="token keyword">true</span><span class="token punctuation">;</span>
+<span class="token type">bool</span> <span class="token variable">isGameOver</span> <span class="token operator">=</span> <span class="token keyword">false</span><span class="token punctuation">;</span>
+</code><button class="copy-btn">Copy</button></pre>
+
+            <h3>Void (`void`)</h3>
+            <p>Means "no type" or "no value". It is primarily used to specify that a function does not return any value.</p>
+            <pre><code class="language-cpp"><span class="token type">void</span> <span class="token function">printMessage</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"This function doesn't return anything."</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>Table of Data Types</h2>
+            <p>The exact size of data types can vary by system architecture (e.g., 32-bit vs. 64-bit), but the values below are common.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data Type</th>
+                        <th>Size (Bytes)</th>
+                        <th>Range</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>bool</code></td>
+                        <td>1</td>
+                        <td><code>true</code> or <code>false</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>char</code></td>
+                        <td>1</td>
+                        <td>-128 to 127 or 0 to 255</td>
+                    </tr>
+                    <tr>
+                        <td><code>unsigned char</code></td>
+                        <td>1</td>
+                        <td>0 to 255</td>
+                    </tr>
+                    <tr>
+                        <td><code>short</code></td>
+                        <td>2</td>
+                        <td>-32,768 to 32,767</td>
+                    </tr>
+                    <tr>
+                        <td><code>unsigned short</code></td>
+                        <td>2</td>
+                        <td>0 to 65,535</td>
+                    </tr>
+                    <tr>
+                        <td><code>int</code></td>
+                        <td>4</td>
+                        <td>-2,147,483,648 to 2,147,483,647</td>
+                    </tr>
+                    <tr>
+                        <td><code>unsigned int</code></td>
+                        <td>4</td>
+                        <td>0 to 4,294,967,295</td>
+                    </tr>
+                    <tr>
+                        <td><code>long</code></td>
+                        <td>4 or 8</td>
+                        <td>Varies, typically same as <code>int</code> or <code>long long</code></td>
+                    </tr>
+                     <tr>
+                        <td><code>long long</code></td>
+                        <td>8</td>
+                        <td>-(2^63) to (2^63)-1</td>
+                    </tr>
+                    <tr>
+                        <td><code>unsigned long long</code></td>
+                        <td>8</td>
+                        <td>0 to (2^64)-1</td>
+                    </tr>
+                    <tr>
+                        <td><code>float</code></td>
+                        <td>4</td>
+                        <td>Approx. 7 decimal digits of precision</td>
+                    </tr>
+                    <tr>
+                        <td><code>double</code></td>
+                        <td>8</td>
+                        <td>Approx. 15 decimal digits of precision</td>
+                    </tr>
+                    <tr>
+                        <td><code>long double</code></td>
+                        <td>10 or 12 or 16</td>
+                        <td>Higher precision than <code>double</code></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    
+    <button id="back-to-top" title="Go to top">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

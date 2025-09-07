@@ -1,0 +1,321 @@
+/* --- Basic Setup & Variables --- */
+:root {
+    --primary-color: #4a90e2;
+    --secondary-color: #50e3c2;
+    --background-color: #f4f7f6;
+    --surface-color: #ffffff;
+    --text-color: #333;
+    --heading-color: #1a2a3a;
+    --border-color: #e0e0e0;
+    --code-bg: #2d2d2d;
+    --code-text: #f8f8f2;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    --gradient: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+.dark-theme {
+    --background-color: #121212;
+    --surface-color: #1e1e1e;
+    --text-color: #e0e0e0;
+    --heading-color: #ffffff;
+    --border-color: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* --- Reusable Components --- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: var(--surface-color);
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid var(--border-color);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* --- Navbar --- */
+.navbar {
+    background-color: var(--surface-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-weight: 700;
+    font-size: 1.5rem;
+    background-image: var(--gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-image: var(--gradient);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after, .nav-links a.active::after {
+    width: 100%;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--primary-color);
+}
+
+#theme-toggler {
+    padding: 8px 16px;
+    border: none;
+    background-image: var(--gradient);
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#theme-toggler:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(74, 144, 226, 0.4);
+}
+
+/* --- Hero Header --- */
+.hero {
+    background: var(--gradient);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero .subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* --- Page Content --- */
+.page-content {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.page-content h1, .page-content h2, .page-content h3 {
+    color: var(--heading-color);
+    margin-bottom: 15px;
+}
+
+.page-content header {
+    text-align: center;
+    margin-bottom: 40px;
+    animation: slideInUp 0.8s ease-out;
+}
+
+.page-content header h1 {
+    font-size: 2.5rem;
+}
+
+.page-content section {
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* --- Code Blocks --- */
+pre {
+    background: var(--code-bg);
+    color: var(--code-text);
+    padding: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: 'Source Code Pro', monospace;
+    position: relative;
+}
+
+code {
+    font-family: 'Source Code Pro', monospace;
+}
+
+.copy-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #555;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+pre:hover .copy-btn {
+    opacity: 1;
+}
+
+/* --- Back to Top Button --- */
+#back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    background-image: var(--gradient);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 100;
+}
+
+/* --- Animations --- */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideInUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* --- Table Styling --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 0.9em;
+    box-shadow: var(--shadow);
+}
+
+table thead tr {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-align: left;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+}
+
+table tbody tr {
+    background-color: var(--surface-color);
+}
+
+table tbody tr:nth-of-type(even) {
+    background-color: var(--background-color);
+}
+
+table tbody tr:last-of-type {
+    border-bottom: 2px solid var(--primary-color);
+}
+
+/* Add these styles to your existing style.css file */
+
+/* --- Syntax Highlighting --- */
+pre code .token.comment { color: #6a9955; font-style: italic; }
+pre code .token.preprocessor { color: #808080; }
+pre code .token.keyword { color: #569cd6; }
+pre code .token.string { color: #ce9178; }
+pre code .token.number { color: #b5cea8; }
+pre code .token.operator { color: #d4d4d4; }
+pre code .token.punctuation { color: #d4d4d4; }
+pre code .token.function { color: #dcdcaa; }
+pre code .token.type { color: #4ec9b0; }
+pre code .token.variable { color: #9cdcfe; }
+
+/* Dark theme adjustments for highlighting */
+.dark-theme pre code .token.comment { color: #608b4e; }
+.dark-theme pre code .token.keyword { color: #c586c0; }
+.dark-theme pre code .token.operator { color: #b4b4b4; }
+.dark-theme pre code .token.punctuation { color: #b4b4b4; }
+
+/* for pseudocode highlighting */
+pre code .token.pseudo-keyword { color: #c586c0; font-weight: bold; }
+
+
+/* For inline code snippets like `int` */
+code {
+    background-color: #e9ecef;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: "Courier New", Courier, monospace;
+    color: #c7254e; /* A nice color for inline code */
+}
+
+/* For dark theme */
+.dark-theme code {
+    background-color: #3a3a3a;
+    color: #ff8b9f;
+}
+
+/* This resets the inline style for code inside a <pre> block */
+pre code {
+    background-color: inherit;
+    padding: 0;
+    border-radius: 0;
+    color: inherit; /* Inherit color from the <pre> block */
+    font-family: 'Source Code Pro', monospace; /* Use the block font */
+}

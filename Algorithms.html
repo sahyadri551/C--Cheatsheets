@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithm, Flowchart & Pseudocode</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DSA Notes</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="algorithms.html" class="active">Algorithms</a></li>
+                <li><a href="intro_cpp.html">C++ Intro</a></li>
+                <li><a href="data_types.html">Data Types</a></li>
+                <li><a href="operators.html">Operators</a></li>
+                <li><a href="conditionals.html">Conditionals</a></li>
+                <li><a href="loops.html">Loops</a></li>
+            </ul>
+            <button id="theme-toggler">Toggle Theme</button>
+        </div>
+    </nav>
+    
+    <main class="container page-content">
+        <header>
+            <h1>Algorithm, Flowchart, and Pseudocode</h1>
+            <p class="subtitle">The foundation of problem-solving in programming.</p>
+        </header>
+
+        <section class="card">
+            <h2>How To Solve Problems 🤔</h2>
+            <p>Problem-solving in programming is a structured process. Before writing a single line of code, it's crucial to understand the problem and plan the solution. This involves:</p>
+            <ol>
+                <li><strong>Understanding the Problem:</strong> Clearly define what the input is and what the desired output should be. Identify any constraints or special conditions.</li>
+                <li><strong>Devising a Plan:</strong> Think about the steps needed to get from the input to the output. This is where algorithms, flowcharts, and pseudocode come in. They are tools for planning and visualizing your logic.</li>
+                <li><strong>Carrying out the Plan:</strong> Translate your plan (pseudocode or flowchart) into actual code in a programming language like C++.</li>
+                <li><strong>Reviewing/Reflecting:</strong> Test your code with various inputs (including edge cases) to ensure it works correctly and is efficient.</li>
+            </ol>
+        </section>
+        
+        <section class="card">
+            <h2>Definitions 📖</h2>
+            
+            <h3>Algorithm</h3>
+            <p>An <strong>algorithm</strong> is a finite sequence of well-defined, step-by-step instructions designed to perform a specific task or solve a particular problem. It is the core logic, the "recipe," that a computer follows. An algorithm must be unambiguous and executable.</p>
+
+            <h3>Flowchart</h3>
+            <p>A <strong>flowchart</strong> is a graphical or visual representation of an algorithm. It uses standard symbols connected by arrows to illustrate the sequence of operations and the flow of control in a program. It helps in visualizing the logic and finding flaws.</p>
+            
+
+            <h3>Pseudocode</h3>
+            <p><strong>Pseudocode</strong> (from "pseudo" meaning fake) is an informal, high-level description of an algorithm. It uses the structural conventions of a programming language, but is intended for human reading rather than machine reading. It's a bridge between the abstract algorithm and the concrete implementation in code.</p>
+        </section>
+
+        <section class="card">
+            <h2>Writing Methodology</h2>
+            
+            <h3>Writing an Algorithm</h3>
+            <ul>
+                <li><strong>Clarity:</strong> Each step must be clear and unambiguous.</li>
+                <li><strong>Input/Output:</strong> Clearly define the inputs the algorithm takes and the output it produces.</li>
+                <li><strong>Finiteness:</strong> The algorithm must terminate after a finite number of steps.</li>
+                <li><strong>Effectiveness:</strong> Each instruction must be basic enough to be carried out manually.</li>
+                <li><strong>Language Independent:</strong> State steps in a way that is not tied to a specific programming language's syntax.</li>
+            </ul>
+
+            <h3>Drawing a Flowchart</h3>
+            <ul>
+                <li><strong>Standard Symbols:</strong> Use standard symbols: ovals for start/end, rectangles for processes, diamonds for decisions, and parallelograms for input/output.</li>
+                <li><strong>Clear Flow:</strong> The flow should be logical, typically from top to bottom.</li>
+                <li><strong>Connectors:</strong> Use arrows to show the direction of flow. Every path must be connected.</li>
+                <li><strong>Simplicity:</strong> Keep the chart clear, concise, and as simple as possible.</li>
+            </ul>
+
+            <h3>Writing Pseudocode</h3>
+            <ul>
+                <li><strong>Keywords:</strong> Use programming-like keywords for common actions (e.g., `READ`, `PRINT`, `SET`, `IF`, `ELSE`, `WHILE`, `FOR`).</li>
+                <li><strong>Indentation:</strong> Use indentation to show hierarchy and nesting within loops and conditionals.</li>
+                <li><strong>Natural Language:</strong> Use plain English to describe complex operations.</li>
+                <li><strong>Conciseness:</strong> Keep it simple and focused on the logic, not on syntax details.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Differences at a Glance</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Algorithm</th>
+                        <th>Flowchart</th>
+                        <th>Pseudocode</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Representation</strong></td>
+                        <td>A set of well-defined steps or instructions.</td>
+                        <td>A graphical representation using symbols.</td>
+                        <td>Text-based, using natural language and programming constructs.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ease of Writing</strong></td>
+                        <td>Can be complex to articulate formally.</td>
+                        <td>Time-consuming to draw, especially for complex logic.</td>
+                        <td>Quick and easy to write and modify.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Debugging</strong></td>
+                        <td>Debugging is abstract, focused on logic.</td>
+                        <td>Easy to debug the logical flow by tracing paths visually.</td>
+                        <td>Easier to debug than an algorithm.</td>
+                    </tr>
+                     <tr>
+                        <td><strong>Formality</strong></td>
+                        <td>Can be formal (mathematical) or informal.</td>
+                        <td>Formal, using standard, universally accepted symbols.</td>
+                        <td>Informal, with no strict syntax rules.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section class="card">
+            <h2>5 Basic Example Problems 🎯</h2>
+            
+            <div class="example">
+                <h3>1. Add Two Numbers</h3>
+                <p><strong>Algorithm:</strong></p>
+                <ol>
+                    <li>Start.</li>
+                    <li>Declare three integer variables: `num1`, `num2`, and `sum`.</li>
+                    <li>Read the values for `num1` and `num2` from the user.</li>
+                    <li>Calculate the sum: `sum = num1 + num2`.</li>
+                    <li>Display the value of `sum`.</li>
+                    <li>Stop.</li>
+                </ol>
+                <p><strong>Pseudocode:</strong></p>
+                <pre><code><span class="token pseudo-keyword">BEGIN</span>
+    <span class="token pseudo-keyword">READ</span> num1, num2
+    <span class="token pseudo-keyword">SET</span> sum = num1 + num2
+    <span class="token pseudo-keyword">PRINT</span> sum
+<span class="token pseudo-keyword">END</span></code></pre>
+                <p><strong>Flowchart:</strong></p>
+                
+            </div>
+            <hr>
+            <div class="example">
+                <h3>2. Find the Larger of Two Numbers</h3>
+                <p><strong>Algorithm:</strong></p>
+                <ol>
+                    <li>Start.</li>
+                    <li>Declare two integer variables: `num1`, `num2`.</li>
+                    <li>Read the values for `num1` and `num2`.</li>
+                    <li>Check if `num1` is greater than `num2`.</li>
+                    <li>If it is true, display "`num1` is larger".</li>
+                    <li>Otherwise, check if `num2` is greater than `num1`.</li>
+                    <li>If it is true, display "`num2` is larger".</li>
+                    <li>Otherwise, display "Both numbers are equal".</li>
+                    <li>Stop.</li>
+                </ol>
+                <p><strong>Pseudocode:</strong></p>
+                <pre><code><span class="token pseudo-keyword">BEGIN</span>
+    <span class="token pseudo-keyword">READ</span> num1, num2
+    <span class="token pseudo-keyword">IF</span> num1 > num2 <span class="token pseudo-keyword">THEN</span>
+        <span class="token pseudo-keyword">PRINT</span> "num1 is larger"
+    <span class="token pseudo-keyword">ELSE IF</span> num2 > num1 <span class="token pseudo-keyword">THEN</span>
+        <span class="token pseudo-keyword">PRINT</span> "num2 is larger"
+    <span class="token pseudo-keyword">ELSE</span>
+        <span class="token pseudo-keyword">PRINT</span> "Both are equal"
+    <span class="token pseudo-keyword">ENDIF</span>
+<span class="token pseudo-keyword">END</span></code></pre>
+                <p><strong>Flowchart:</strong></p>
+                
+            </div>
+            <hr>
+            <div class="example">
+                <h3>3. Calculate Simple Interest</h3>
+                <p><strong>Algorithm:</strong></p>
+                <ol>
+                    <li>Start.</li>
+                    <li>Declare four variables: `principal`, `rate`, `time`, `interest`.</li>
+                    <li>Read the values for `principal`, `rate`, and `time`.</li>
+                    <li>Calculate the interest using the formula: `interest = (principal * rate * time) / 100`.</li>
+                    <li>Display the calculated `interest`.</li>
+                    <li>Stop.</li>
+                </ol>
+                <p><strong>Pseudocode:</strong></p>
+                <pre><code><span class="token pseudo-keyword">BEGIN</span>
+    <span class="token pseudo-keyword">READ</span> principal, rate, time
+    <span class="token pseudo-keyword">SET</span> interest = (principal * rate * time) / 100
+    <span class="token pseudo-keyword">PRINT</span> interest
+<span class="token pseudo-keyword">END</span></code></pre>
+                <p><strong>Flowchart:</strong></p>
+                
+            </div>
+            <hr>
+            <div class="example">
+                <h3>4. Check if a Number is Even or Odd</h3>
+                <p><strong>Algorithm:</strong></p>
+                <ol>
+                    <li>Start.</li>
+                    <li>Declare an integer variable `num`.</li>
+                    <li>Read the value of `num`.</li>
+                    <li>Calculate the remainder when `num` is divided by 2.</li>
+                    <li>If the remainder is 0, display "The number is Even".</li>
+                    <li>Else, display "The number is Odd".</li>
+                    <li>Stop.</li>
+                </ol>
+                <p><strong>Pseudocode:</strong></p>
+                <pre><code><span class="token pseudo-keyword">BEGIN</span>
+    <span class="token pseudo-keyword">READ</span> num
+    <span class="token pseudo-keyword">IF</span> num MOD 2 == 0 <span class="token pseudo-keyword">THEN</span>
+        <span class="token pseudo-keyword">PRINT</span> "Even"
+    <span class="token pseudo-keyword">ELSE</span>
+        <span class="token pseudo-keyword">PRINT</span> "Odd"
+    <span class="token pseudo-keyword">ENDIF</span>
+<span class="token pseudo-keyword">END</span></code></pre>
+                <p><strong>Flowchart:</strong></p>
+                
+            </div>
+            <hr>
+            <div class="example">
+                <h3>5. Find the Factorial of a Number</h3>
+                <p><strong>Algorithm:</strong></p>
+                <ol>
+                    <li>Start.</li>
+                    <li>Declare variables: `num`, `factorial`, and a loop counter `i`.</li>
+                    <li>Initialize `factorial` to 1.</li>
+                    <li>Read the value of `num`.</li>
+                    <li>If `num` is negative, display an error message.</li>
+                    <li>Else if `num` is 0, display "Factorial is 1".</li>
+                    <li>Else, run a loop from `i = 1` to `num`.</li>
+                    <li>Inside the loop, update `factorial` to `factorial * i`.</li>
+                    <li>After the loop finishes, display the final value of `factorial`.</li>
+                    <li>Stop.</li>
+                </ol>
+                <p><strong>Pseudocode:</strong></p>
+                <pre><code><span class="token pseudo-keyword">BEGIN</span>
+    <span class="token pseudo-keyword">READ</span> num
+    <span class="token pseudo-keyword">IF</span> num < 0 <span class="token pseudo-keyword">THEN</span>
+        <span class="token pseudo-keyword">PRINT</span> "Error: Factorial not defined for negative numbers"
+    <span class="token pseudo-keyword">ELSE</span>
+        <span class="token pseudo-keyword">SET</span> factorial = 1
+        <span class="token pseudo-keyword">FOR</span> i = 1 to num
+            <span class="token pseudo-keyword">SET</span> factorial = factorial * i
+        <span class="token pseudo-keyword">ENDFOR</span>
+        <span class="token pseudo-keyword">PRINT</span> "Factorial is ", factorial
+    <span class="token pseudo-keyword">ENDIF</span>
+<span class="token pseudo-keyword">END</span></code></pre>
+                <p><strong>Flowchart:</strong></p>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <button id="back-to-top" title="Go to top">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

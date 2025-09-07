@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Loops</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DSA Notes</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="algorithms.html">Algorithms</a></li>
+                <li><a href="intro_cpp.html">C++ Intro</a></li>
+                <li><a href="data_types.html">Data Types</a></li>
+                <li><a href="operators.html">Operators</a></li>
+                <li><a href="conditionals.html">Conditionals</a></li>
+                <li><a href="loops.html" class="active">Loops</a></li>
+            </ul>
+            <button id="theme-toggler">Toggle Theme</button>
+        </div>
+    </nav>
+    
+    <main class="container page-content">
+        <header>
+            <h1>Loops in C++</h1>
+            <p class="subtitle">Automating repetitive tasks with elegance and efficiency.</p>
+        </header>
+
+        <section class="card">
+            <h2>Introduction to Loops 🔁</h2>
+            <p>In programming, loops are used to execute a block of code repeatedly as long as a specified condition is true. They are a fundamental concept that helps in writing concise code for repetitive tasks, such as iterating over a collection of data, performing calculations, or reading multiple inputs.</p>
+        </section>
+        
+        <section class="card">
+            <h2>The `for` Loop</h2>
+            <p>The <code>for</code> loop is ideal when you know exactly how many times you want to execute the loop. It consists of three parts, separated by semicolons:</p>
+            <ul>
+                <li><strong>Initialization:</strong> Executed once at the beginning. Used to declare and initialize a loop control variable.</li>
+                <li><strong>Condition:</strong> Evaluated before each iteration. The loop continues as long as this condition is true.</li>
+                <li><strong>Update (or Increment/Decrement):</strong> Executed at the end of each iteration. Used to modify the loop control variable.</li>
+            </ul>
+            <pre><code class="language-cpp"><span class="token comment">// Syntax: for (initialization; condition; update)</span>
+<span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token comment">// This loop prints numbers from 1 to 5</span>
+    <span class="token keyword">for</span> <span class="token punctuation">(</span><span class="token type">int</span> <span class="token variable">i</span> <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span> <span class="token variable">i</span> <span class="token operator">&lt;=</span> <span class="token number">5</span><span class="token punctuation">;</span> <span class="token variable">i</span><span class="token operator">++</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Iteration "</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">i</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>The `while` Loop</h2>
+            <p>The <code>while</code> loop, also known as an <strong>entry-controlled loop</strong>, repeatedly executes a block of code as long as a given condition is true. The condition is checked <em>before</em> the loop body is executed. This means if the condition is initially false, the loop will not execute at all.</p>
+            <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token type">int</span> <span class="token variable">n</span> <span class="token operator">=</span> <span class="token number">5</span><span class="token punctuation">;</span>
+    <span class="token comment">// This loop will run as long as n > 0</span>
+    <span class="token keyword">while</span> <span class="token punctuation">(</span><span class="token variable">n</span> <span class="token operator">></span> <span class="token number">0</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Countdown: "</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">n</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+        <span class="token variable">n</span><span class="token operator">--</span><span class="token punctuation">;</span> <span class="token comment">// Don't forget to update the variable!</span>
+    <span class="token punctuation">}</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>The `do-while` Loop</h2>
+            <p>The <code>do-while</code> loop is an <strong>exit-controlled loop</strong>. It is similar to the <code>while</code> loop, but the loop body is executed at least once before the condition is checked. The condition is evaluated at the <em>end</em> of each iteration.</p>
+            <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token type">int</span> <span class="token variable">number</span><span class="token punctuation">;</span>
+    <span class="token keyword">do</span> <span class="token punctuation">{</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Enter a positive number: "</span><span class="token punctuation">;</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cin</span> <span class="token operator">>></span> <span class="token variable">number</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">while</span> <span class="token punctuation">(</span><span class="token variable">number</span> <span class="token operator">&lt;=</span> <span class="token number">0</span><span class="token punctuation">)</span><span class="token punctuation">;</span> <span class="token comment">// Note the semicolon at the end</span>
+
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"You entered: "</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">number</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>Nested Loops</h2>
+            <p>A nested loop is a loop inside another loop. The inner loop executes all its iterations for each single iteration of the outer loop. This is commonly used for working with two-dimensional structures, like matrices or printing patterns.</p>
+            <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token comment">// This prints a 3x3 grid of asterisks</span>
+    <span class="token keyword">for</span> <span class="token punctuation">(</span><span class="token type">int</span> <span class="token variable">i</span> <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span> <span class="token variable">i</span> <span class="token operator">&lt;=</span> <span class="token number">3</span><span class="token punctuation">;</span> <span class="token variable">i</span><span class="token operator">++</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>      <span class="token comment">// Outer loop (for rows)</span>
+        <span class="token keyword">for</span> <span class="token punctuation">(</span><span class="token type">int</span> <span class="token variable">j</span> <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span> <span class="token variable">j</span> <span class="token operator">&lt;=</span> <span class="token number">3</span><span class="token punctuation">;</span> <span class="token variable">j</span><span class="token operator">++</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>    <span class="token comment">// Inner loop (for columns)</span>
+            <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"* "</span><span class="token punctuation">;</span>
+        <span class="token punctuation">}</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// New line after each row</span>
+    <span class="token punctuation">}</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>Loop Control Statements 🛑</h2>
+            <p>Loop control statements change the normal execution flow of a loop. C++ provides two main statements for this purpose.</p>
+
+            <h3>The `break` Statement</h3>
+            <p>The <code>break</code> statement terminates the loop immediately and transfers execution to the statement immediately following the loop. It is used to exit a loop early, even if the loop condition is still true.</p>
+            <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token keyword">for</span> <span class="token punctuation">(</span><span class="token type">int</span> <span class="token variable">i</span> <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span> <span class="token variable">i</span> <span class="token operator">&lt;=</span> <span class="token number">10</span><span class="token punctuation">;</span> <span class="token variable">i</span><span class="token operator">++</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">i</span> <span class="token operator">==</span> <span class="token number">5</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+            <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Breaking the loop at i = 5"</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+            <span class="token keyword">break</span><span class="token punctuation">;</span> <span class="token comment">// Exit the loop</span>
+        <span class="token punctuation">}</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">i</span> <span class="token operator">&lt;&lt;</span> <span class="token string">" "</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    <span class="token comment">// Output: 1 2 3 4 Breaking the loop at i = 5</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+
+            <h3>The `continue` Statement</h3>
+            <p>The <code>continue</code> statement skips the current iteration of the loop and immediately proceeds to the next iteration. Any code after the <code>continue</code> statement within the loop body is ignored for that iteration.</p>
+             <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token keyword">for</span> <span class="token punctuation">(</span><span class="token type">int</span> <span class="token variable">i</span> <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span> <span class="token variable">i</span> <span class="token operator">&lt;=</span> <span class="token number">5</span><span class="token punctuation">;</span> <span class="token variable">i</span><span class="token operator">++</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">i</span> <span class="token operator">==</span> <span class="token number">3</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+            <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"(Skipping 3) "</span><span class="token punctuation">;</span>
+            <span class="token keyword">continue</span><span class="token punctuation">;</span> <span class="token comment">// Skip this iteration</span>
+        <span class="token punctuation">}</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">i</span> <span class="token operator">&lt;&lt;</span> <span class="token string">" "</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    <span class="token comment">// Output: 1 2 (Skipping 3) 4 5</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+    </main>
+
+    <button id="back-to-top" title="Go to top">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

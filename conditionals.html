@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Conditional Statements</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DSA Notes</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="algorithms.html">Algorithms</a></li>
+                <li><a href="intro_cpp.html">C++ Intro</a></li>
+                <li><a href="data_types.html">Data Types</a></li>
+                <li><a href="operators.html">Operators</a></li>
+                <li><a href="conditionals.html" class="active">Conditionals</a></li>
+                <li><a href="loops.html">Loops</a></li>
+            </ul>
+            <button id="theme-toggler">Toggle Theme</button>
+        </div>
+    </nav>
+    
+    <main class="container page-content">
+        <header>
+            <h1>Conditional Statements</h1>
+            <p class="subtitle">Making decisions and controlling the flow of your C++ programs.</p>
+        </header>
+
+        <section class="card">
+            <h2>Introduction and Explanation</h2>
+            <p>Conditional statements allow a program to execute different blocks of code based on whether a certain condition is true or false. This enables decision-making, which is fundamental to programming.</p>
+        </section>
+        
+        <section class="card">
+            <h2>The `if` Statement</h2>
+            <p>The `if` statement executes a block of code only if its condition is true.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">age</span> <span class="token operator">=</span> <span class="token number">20</span><span class="token punctuation">;</span>
+<span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">age</span> <span class="token operator">&gt;=</span> <span class="token number">18</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"You are eligible to vote."</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+<span class="token comment">// Output: You are eligible to vote.</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>The `if-else` Statement</h2>
+            <p>The `if-else` statement executes one block of code if the condition is true and another block if it is false.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">number</span> <span class="token operator">=</span> <span class="token number">7</span><span class="token punctuation">;</span>
+<span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">number</span> <span class="token operator">%</span> <span class="token number">2</span> <span class="token operator">==</span> <span class="token number">0</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"The number is even."</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"The number is odd."</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+<span class="token comment">// Output: The number is odd.</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>The `if-else if-else` Ladder</h2>
+            <p>This structure allows you to check multiple conditions sequentially. It executes the block of the first condition that is true.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">marks</span> <span class="token operator">=</span> <span class="token number">75</span><span class="token punctuation">;</span>
+<span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">marks</span> <span class="token operator">&gt;=</span> <span class="token number">90</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Grade A"</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">marks</span> <span class="token operator">&gt;=</span> <span class="token number">80</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Grade B"</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">marks</span> <span class="token operator">&gt;=</span> <span class="token number">70</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Grade C"</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Grade D"</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+<span class="token comment">// Output: Grade C</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>The `switch` Statement</h2>
+            <p>The `switch` statement is an alternative to a long `if-else if-else` ladder. It evaluates an expression and executes the code block (`case`) that matches the expression's value. The `break` statement is crucial to prevent "fall-through" to the next case.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">day</span> <span class="token operator">=</span> <span class="token number">4</span><span class="token punctuation">;</span>
+<span class="token keyword">switch</span> <span class="token punctuation">(</span><span class="token variable">day</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">case</span> <span class="token number">1</span><span class="token punctuation">:</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Monday"</span><span class="token punctuation">;</span>
+    <span class="token keyword">break</span><span class="token punctuation">;</span>
+  <span class="token keyword">case</span> <span class="token number">2</span><span class="token punctuation">:</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Tuesday"</span><span class="token punctuation">;</span>
+    <span class="token keyword">break</span><span class="token punctuation">;</span>
+  <span class="token keyword">case</span> <span class="token number">3</span><span class="token punctuation">:</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Wednesday"</span><span class="token punctuation">;</span>
+    <span class="token keyword">break</span><span class="token punctuation">;</span>
+  <span class="token keyword">case</span> <span class="token number">4</span><span class="token punctuation">:</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Thursday"</span><span class="token punctuation">;</span>
+    <span class="token keyword">break</span><span class="token punctuation">;</span>
+  <span class="token keyword">default</span><span class="token punctuation">:</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Another day"</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+<span class="token comment">// Output: Thursday</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>Nested `if-else` and `switch`</h2>
+            <p>You can place conditional statements inside other conditional statements. This is called nesting.</p>
+            <pre><code class="language-cpp"><span class="token comment">// Nested if-else example</span>
+<span class="token type">int</span> <span class="token variable">age</span> <span class="token operator">=</span> <span class="token number">25</span><span class="token punctuation">;</span>
+<span class="token type">bool</span> <span class="token variable">hasLicense</span> <span class="token operator">=</span> <span class="token keyword">true</span><span class="token punctuation">;</span>
+
+<span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">age</span> <span class="token operator">&gt;=</span> <span class="token number">18</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">hasLicense</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"You can drive."</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"You are old enough, but need a license."</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"You cannot drive."</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+<span class="token comment">// Output: You can drive.</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>Sample Problems 🎯</h2>
+            <h3>1. Grading System</h3>
+            <p><strong>Problem:</strong> Assign a grade (A, B, C, D, F) based on a student's score.</p>
+            
+            <h4>Solution using `if-else if-else`</h4>
+            <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token type">int</span> <span class="token variable">score</span> <span class="token operator">=</span> <span class="token number">88</span><span class="token punctuation">;</span>
+    <span class="token type">char</span> <span class="token variable">grade</span><span class="token punctuation">;</span>
+
+    <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">score</span> <span class="token operator">&gt;=</span> <span class="token number">90</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'A'</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">score</span> <span class="token operator">&gt;=</span> <span class="token number">80</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'B'</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">score</span> <span class="token operator">&gt;=</span> <span class="token number">70</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'C'</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">score</span> <span class="token operator">&gt;=</span> <span class="token number">60</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'D'</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+        <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'F'</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"The grade is: "</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">grade</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+            
+            <h4>Solution using `switch`</h4>
+            <p>Note: A direct `switch` on a range is not possible. A common trick is to divide by 10.</p>
+             <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token type">int</span> <span class="token variable">score</span> <span class="token operator">=</span> <span class="token number">88</span><span class="token punctuation">;</span>
+    <span class="token type">char</span> <span class="token variable">grade</span><span class="token punctuation">;</span>
+
+    <span class="token keyword">switch</span> <span class="token punctuation">(</span><span class="token variable">score</span> <span class="token operator">/</span> <span class="token number">10</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token keyword">case</span> <span class="token number">10</span><span class="token punctuation">:</span>
+        <span class="token keyword">case</span> <span class="token number">9</span><span class="token punctuation">:</span>
+            <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'A'</span><span class="token punctuation">;</span>
+            <span class="token keyword">break</span><span class="token punctuation">;</span>
+        <span class="token keyword">case</span> <span class="token number">8</span><span class="token punctuation">:</span>
+            <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'B'</span><span class="token punctuation">;</span>
+            <span class="token keyword">break</span><span class="token punctuation">;</span>
+        <span class="token keyword">case</span> <span class="token number">7</span><span class="token punctuation">:</span>
+            <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'C'</span><span class="token punctuation">;</span>
+            <span class="token keyword">break</span><span class="token punctuation">;</span>
+        <span class="token keyword">case</span> <span class="token number">6</span><span class="token punctuation">:</span>
+            <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'D'</span><span class="token punctuation">;</span>
+            <span class="token keyword">break</span><span class="token punctuation">;</span>
+        <span class="token keyword">default</span><span class="token punctuation">:</span>
+            <span class="token variable">grade</span> <span class="token operator">=</span> <span class="token string">'F'</span><span class="token punctuation">;</span>
+            <span class="token keyword">break</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"The grade is: "</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">grade</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+            
+            <h3>2. Check if a number is positive, negative, or zero</h3>
+            <p><strong>Problem:</strong> Determine if a given integer is positive, negative, or zero.</p>
+
+            <h4>Solution using `if-else if-else`</h4>
+            <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token type">int</span> <span class="token variable">number</span> <span class="token operator">=</span> <span class="token operator">-</span><span class="token number">5</span><span class="token punctuation">;</span>
+
+    <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">number</span> <span class="token operator">&gt;</span> <span class="token number">0</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"The number is positive."</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token variable">number</span> <span class="token operator">&lt;</span> <span class="token number">0</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"The number is negative."</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+        <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"The number is zero."</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+            
+            <p>A `switch` statement is not suitable for this problem because `switch` works by checking for equality against specific constant values (`case 0:`, `case 1:`, etc.), not by evaluating relational conditions like "greater than" or "less than". The `if-else if-else` structure is the correct tool for this task.</p>
+        </section>
+    </main>
+    
+    <button id="back-to-top" title="Go to top">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

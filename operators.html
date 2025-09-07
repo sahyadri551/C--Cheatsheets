@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Operators</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DSA Notes</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="algorithms.html">Algorithms</a></li>
+                <li><a href="intro_cpp.html">C++ Intro</a></li>
+                <li><a href="data_types.html">Data Types</a></li>
+                <li><a href="operators.html" class="active">Operators</a></li>
+                <li><a href="conditionals.html">Conditionals</a></li>
+                <li><a href="loops.html">Loops</a></li>
+            </ul>
+            <button id="theme-toggler">Toggle Theme</button>
+        </div>
+    </nav>
+    
+    <main class="container page-content">
+        <header>
+            <h1>Operators in C++</h1>
+            <p class="subtitle">Symbols that perform operations on variables and values.</p>
+        </header>
+
+        <section class="card">
+            <h2>Introduction and Explanation</h2>
+            <p>Operators are special symbols that tell the compiler to perform specific mathematical, relational, or logical operations and produce a final result. For example, the `+` operator is used for addition.</p>
+            <p>The values an operator acts on are called <strong>operands</strong>. For example, in `5 + 3`, `5` and `3` are operands and `+` is the operator.</p>
+        </section>
+        
+        <section class="card">
+            <h2>Operators by Number of Operands</h2>
+
+            <h3>Unary Operators</h3>
+            <p>These operators work on a single operand.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">a</span> <span class="token operator">=</span> <span class="token number">5</span><span class="token punctuation">;</span>
+<span class="token variable">a</span><span class="token operator">++</span><span class="token punctuation">;</span> <span class="token comment">// 'a' is the single operand for the increment operator '++'. Now a is 6.</span>
+<span class="token variable">a</span><span class="token operator">--</span><span class="token punctuation">;</span> <span class="token comment">// 'a' is the single operand for the decrement operator '--'. Now a is 5.</span>
+</code><button class="copy-btn">Copy</button></pre>
+
+            <h3>Binary Operators</h3>
+            <p>These operators work on two operands. This is the most common type.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">x</span> <span class="token operator">=</span> <span class="token number">10</span><span class="token punctuation">;</span>
+<span class="token type">int</span> <span class="token variable">y</span> <span class="token operator">=</span> <span class="token number">4</span><span class="token punctuation">;</span>
+<span class="token type">int</span> <span class="token variable">sum</span> <span class="token operator">=</span> <span class="token variable">x</span> <span class="token operator">+</span> <span class="token variable">y</span><span class="token punctuation">;</span> <span class="token comment">// '+' is a binary operator with operands 'x' and 'y'. sum is 14.</span>
+</code><button class="copy-btn">Copy</button></pre>
+            
+            <h3>Ternary Operator</h3>
+            <p>This operator works on three operands. C++ has only one: the conditional operator `? :`.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">score</span> <span class="token operator">=</span> <span class="token number">85</span><span class="token punctuation">;</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">string</span> <span class="token variable">result</span> <span class="token operator">=</span> <span class="token punctuation">(</span><span class="token variable">score</span> <span class="token operator">></span> <span class="token number">50</span><span class="token punctuation">)</span> <span class="token operator">?</span> <span class="token string">"Pass"</span> <span class="token operator">:</span> <span class="token string">"Fail"</span><span class="token punctuation">;</span> 
+<span class="token comment">// result will be "Pass"</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>Classification of Operators</h2>
+            
+            <h3>1. Arithmetic Operators</h3>
+            <p>Used for mathematical calculations.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">a</span> <span class="token operator">=</span> <span class="token number">10</span><span class="token punctuation">,</span> <span class="token variable">b</span> <span class="token operator">=</span> <span class="token number">3</span><span class="token punctuation">;</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"a + b = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">a</span> <span class="token operator">+</span> <span class="token variable">b</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 13</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"a - b = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">a</span> <span class="token operator">-</span> <span class="token variable">b</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 7</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"a * b = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">a</span> <span class="token operator">*</span> <span class="token variable">b</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 30</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"a / b = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">a</span> <span class="token operator">/</span> <span class="token variable">b</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 3 (integer division)</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"a % b = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">a</span> <span class="token operator">%</span> <span class="token variable">b</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 1 (modulus/remainder)</span>
+</code><button class="copy-btn">Copy</button></pre>
+
+            <h3>2. Relational Operators</h3>
+            <p>Used to compare two values. They return a boolean result (`true` or `false`).</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">x</span> <span class="token operator">=</span> <span class="token number">5</span><span class="token punctuation">,</span> <span class="token variable">y</span> <span class="token operator">=</span> <span class="token number">8</span><span class="token punctuation">;</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">x</span> <span class="token operator">==</span> <span class="token variable">y</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 0 (false)</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">x</span> <span class="token operator">!=</span> <span class="token variable">y</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 1 (true)</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">x</span> <span class="token operator">></span> <span class="token variable">y</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>  <span class="token comment">// Output: 0 (false)</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">x</span> <span class="token operator">&lt;=</span> <span class="token variable">y</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 1 (true)</span>
+</code><button class="copy-btn">Copy</button></pre>
+            
+            <h3>3. Logical Operators</h3>
+            <p>Used to combine two or more conditions. They also return a boolean result.</p>
+            <pre><code class="language-cpp"><span class="token type">bool</span> <span class="token variable">isSunny</span> <span class="token operator">=</span> <span class="token keyword">true</span><span class="token punctuation">;</span>
+<span class="token type">bool</span> <span class="token variable">isWarm</span> <span class="token operator">=</span> <span class="token keyword">false</span><span class="token punctuation">;</span>
+<span class="token comment">// Logical AND (&&): true only if both operands are true</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">isSunny</span> <span class="token operator">&amp;&amp;</span> <span class="token variable">isWarm</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 0 (false)</span>
+<span class="token comment">// Logical OR (||): true if at least one operand is true</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">isSunny</span> <span class="token operator">||</span> <span class="token variable">isWarm</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 1 (true)</span>
+<span class="token comment">// Logical NOT (!): inverts the boolean value</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token operator">!</span><span class="token variable">isWarm</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 1 (true)</span>
+</code><button class="copy-btn">Copy</button></pre>
+            
+            <h3>4. Bitwise Operators</h3>
+            <p>Used to perform operations on individual bits of a number.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">a</span> <span class="token operator">=</span> <span class="token number">5</span><span class="token punctuation">;</span>  <span class="token comment">// Binary: 0101</span>
+<span class="token type">int</span> <span class="token variable">b</span> <span class="token operator">=</span> <span class="token number">3</span><span class="token punctuation">;</span>  <span class="token comment">// Binary: 0011</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"a & b = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">a</span> <span class="token operator">&</span> <span class="token variable">b</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 1 (0001)</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"a | b = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">a</span> <span class="token operator">|</span> <span class="token variable">b</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 7 (0111)</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"a ^ b = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">a</span> <span class="token operator">^</span> <span class="token variable">b</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 6 (0110)</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"~a = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token operator">~</span><span class="token variable">a</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>    <span class="token comment">// Output: -6 (bitwise NOT)</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"a &lt;&lt; 1 = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">a</span> <span class="token operator">&lt;&lt;</span> <span class="token number">1</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 10 (Left Shift)</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"a &gt;&gt; 1 = "</span> <span class="token operator">&lt;&lt;</span> <span class="token punctuation">(</span><span class="token variable">a</span> <span class="token operator">&gt;&gt;</span> <span class="token number">1</span><span class="token punctuation">)</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span> <span class="token comment">// Output: 2 (Right Shift)</span>
+</code><button class="copy-btn">Copy</button></pre>
+            
+            <h3>5. Assignment Operators</h3>
+            <p>Used to assign values to variables. The `+=`, `-=`, etc. operators are shorthands.</p>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">num</span> <span class="token operator">=</span> <span class="token number">10</span><span class="token punctuation">;</span> <span class="token comment">// Simple assignment</span>
+
+<span class="token variable">num</span> <span class="token operator">+=</span> <span class="token number">5</span><span class="token punctuation">;</span> <span class="token comment">// Equivalent to: num = num + 5; (num is now 15)</span>
+<span class="token variable">num</span> <span class="token operator">*=</span> <span class="token number">2</span><span class="token punctuation">;</span> <span class="token comment">// Equivalent to: num = num * 2; (num is now 30)</span>
+<span class="token variable">num</span> <span class="token operator">%=</span> <span class="token number">4</span><span class="token punctuation">;</span> <span class="token comment">// Equivalent to: num = num % 4; (num is now 2)</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>Operator Precedence and Associativity</h2>
+            <p><strong>Precedence</strong> determines which operator is performed first in an expression with multiple operators. <strong>Associativity</strong> determines the order for operators of the same precedence.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Precedence</th>
+                        <th>Operator</th>
+                        <th>Description</th>
+                        <th>Associativity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><code>::</code></td>
+                        <td>Scope Resolution</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><code>()</code> <code>[]</code> <code>.</code> <code>-></code><br><code>++</code> <code>--</code></td>
+                        <td>Function call, Subscript, Member Access<br>Postfix Increment/Decrement</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><code>++</code> <code>--</code> <code>+</code> <code>-</code><br><code>!</code> <code>~</code> <code>(type)</code> <code>*</code> <code>&</code> <code>sizeof</code></td>
+                        <td>Prefix Increment/Decrement, Unary Plus/Minus<br>Logical/Bitwise NOT, Type cast, Dereference, Address-of, Sizeof</td>
+                        <td>Right-to-Left</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><code>.*</code> <code>->*</code></td>
+                        <td>Member Pointer Access</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td><code>*</code> <code>/</code> <code>%</code></td>
+                        <td>Multiplication, Division, Modulus</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td><code>+</code> <code>-</code></td>
+                        <td>Addition, Subtraction</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td><code>&lt;&lt;</code> <code>&gt;&gt;</code></td>
+                        <td>Bitwise Left/Right Shift</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td><code>&lt;</code> <code>&lt;=</code> <code>&gt;</code> <code>&gt;=</code></td>
+                        <td>Relational Less/Greater than</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td><code>==</code> <code>!=</code></td>
+                        <td>Relational Equal/Not Equal to</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td><code>&</code></td>
+                        <td>Bitwise AND</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td><code>^</code></td>
+                        <td>Bitwise XOR</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td><code>|</code></td>
+                        <td>Bitwise OR</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td><code>&&</code></td>
+                        <td>Logical AND</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td><code>||</code></td>
+                        <td>Logical OR</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td><code>? :</code></td>
+                        <td>Ternary Conditional</td>
+                        <td>Right-to-Left</td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td><code>=</code> <code>+=</code> <code>-=</code> <code>*=</code> <code>/=</code> <code>%=</code><br><code>&lt;&lt;=</code> <code>&gt;&gt;=</code> <code>&=</code> <code>^=</code> <code>|=</code></td>
+                        <td>Assignment</td>
+                        <td>Right-to-Left</td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td><code>throw</code></td>
+                        <td>Throw exception</td>
+                        <td>Right-to-Left</td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td><code>,</code></td>
+                        <td>Comma</td>
+                        <td>Left-to-Right</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+    
+    <button id="back-to-top" title="Go to top">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to C++</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DSA Notes</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="algorithms.html">Algorithms</a></li>
+                <li><a href="intro_cpp.html" class="active">C++ Intro</a></li>
+                <li><a href="data_types.html">Data Types</a></li>
+                <li><a href="operators.html">Operators</a></li>
+                <li><a href="conditionals.html">Conditionals</a></li>
+                <li><a href="loops.html">Loops</a></li>
+            </ul>
+            <button id="theme-toggler">Toggle Theme</button>
+        </div>
+    </nav>
+    
+    <main class="container page-content">
+        <header>
+            <h1>Introduction to C++</h1>
+            <p class="subtitle">Diving into the fundamentals of the C++ programming language.</p>
+        </header>
+
+        <section class="card">
+            <h2>History 📜</h2>
+            <p>C++ was developed by <strong>Bjarne Stroustrup</strong> at Bell Labs, starting in 1979. It was first released in 1985. C++ was designed as an extension of the C language, originally named "C with Classes." The goal was to add object-oriented programming features to C without sacrificing its speed and low-level memory manipulation capabilities. The name C++ signifies the incremental nature of the changes from C (in C, `++` is the increment operator).</p>
+        </section>
+
+        <section class="card">
+            <h2>Introduction</h2>
+            <p>C++ is a powerful, high-performance, general-purpose programming language. It is a statically typed, compiled language that supports procedural, object-oriented, and generic programming. Because of its performance and flexibility, it's widely used in system software, game development, embedded systems, high-performance computing, and financial applications.</p>
+        </section>
+
+        <section class="card">
+            <h2>Basic C++ Syntax (Boilerplate)</h2>
+            <p>Every C++ program has a basic structure. This is often called "boilerplate" code—the minimum code needed for a program to run.</p>
+            <pre><code class="language-cpp"><span class="token comment">// Preprocessor Directive: Includes the iostream library for input/output</span>
+<span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token comment">// The main function where program execution begins</span>
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token comment">// Your code goes here</span>
+    
+    <span class="token comment">// std::cout is used for outputting text to the console</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Hello, World!"</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+    
+    <span class="token comment">// Return 0 indicates that the program executed successfully</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+            <ul>
+                <li><strong>`#include <iostream>`</strong>: A preprocessor directive that includes the Input/Output Stream library.</li>
+                <li><strong>`int main()`</strong>: The entry point of every C++ program. Execution starts here.</li>
+                <li><strong>`std::cout`</strong>: The standard character output stream, used to print text to the console. The `<<` is the stream insertion operator.</li>
+                <li><strong>`return 0;`</strong>: Exits the `main` function and indicates to the operating system that the program ran without errors.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>How Does Code Run? ⚙️</h2>
+            <p>C++ code goes through a two-step process to become an executable program:</p>
+            <ol>
+                <li><strong>Compilation</strong>: A special program called a <strong>compiler</strong> (like g++) reads your source code (`.cpp` file). It checks for syntax errors and translates the human-readable code into machine-readable object code (`.o` or `.obj` files).</li>
+                <li><strong>Linking</strong>: A program called a <strong>linker</strong> takes the object code and combines it with any necessary libraries (like `iostream`) to create a final executable file (`.exe` on Windows, or no extension on Linux/macOS).</li>
+            </ol>
+            
+        </section>
+
+        <section class="card">
+            <h2>Output in C++</h2>
+            <p>We use `std::cout` to display output. You can print text, numbers, and variables. `std::endl` is used to insert a new line.</p>
+            <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"This is line one."</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"This is line two."</span><span class="token punctuation">;</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">" This is also on line two."</span><span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>Keywords Table</h2>
+            <p>Keywords are reserved words with special meaning to the compiler. You cannot use them as variable names.</p>
+            <table>
+                <thead>
+                    <tr><th>asm</th><th>auto</th><th>bool</th><th>break</th><th>case</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>catch</td><td>char</td><td>class</td><td>const</td><td>continue</td></tr>
+                    <tr><td>default</td><td>delete</td><td>do</td><td>double</td><td>else</td></tr>
+                    <tr><td>enum</td><td>explicit</td><td>export</td><td>extern</td><td>false</td></tr>
+                    <tr><td>float</td><td>for</td><td>friend</td><td>goto</td><td>if</td></tr>
+                    <tr><td>inline</td><td>int</td><td>long</td><td>mutable</td><td>namespace</td></tr>
+                    <tr><td>new</td><td>operator</td><td>private</td><td>protected</td><td>public</td></tr>
+                    <tr><td>register</td><td>return</td><td>short</td><td>signed</td><td>sizeof</td></tr>
+                    <tr><td>static</td><td>struct</td><td>switch</td><td>template</td><td>this</td></tr>
+                    <tr><td>throw</td><td>true</td><td>try</td><td>typedef</td><td>typeid</td></tr>
+                    <tr><td>typename</td><td>union</td><td>unsigned</td><td>using</td><td>virtual</td></tr>
+                    <tr><td>void</td><td>volatile</td><td>while</td><td>...and more</td><td></td></tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section class="card">
+            <h2>Comments</h2>
+            <p>Comments are text in your code that is ignored by the compiler. They are used to explain the code to human readers.</p>
+            <ul>
+                <li><strong>Single-line comments</strong> start with `//`.</li>
+                <li><strong>Multi-line comments</strong> start with `/*` and end with `*/`.</li>
+            </ul>
+            <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token comment">// This is a single-line comment. It's used for short explanations.</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Hello!"</span><span class="token punctuation">;</span> <span class="token comment">// Comments can also be at the end of a line.</span>
+
+    <span class="token comment">/*
+       This is a multi-line comment.
+       It's useful for longer descriptions of a function
+       or a complex block of code.
+    */</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+        </section>
+
+        <section class="card">
+            <h2>Variables</h2>
+            <p>A variable is a named storage location that holds data. In C++, you must declare a variable's type before you can use it.</p>
+            
+            <h3>Different methods of declaration</h3>
+            <pre><code class="language-cpp"><span class="token comment">// Method 1: Declare now, initialize later</span>
+<span class="token type">int</span> <span class="token variable">age</span><span class="token punctuation">;</span> 
+<span class="token variable">age</span> <span class="token operator">=</span> <span class="token number">25</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Method 2: Declare and initialize at the same time (C-style)</span>
+<span class="token type">int</span> <span class="token variable">weight</span> <span class="token operator">=</span> <span class="token number">70</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Method 3: Brace initialization (Modern C++)</span>
+<span class="token type">int</span> <span class="token variable">height</span> <span class="token punctuation">{</span><span class="token number">180</span><span class="token punctuation">};</span> 
+</code><button class="copy-btn">Copy</button></pre>
+            
+            <h3>Print its value</h3>
+            <pre><code class="language-cpp"><span class="token preprocessor">#include &lt;iostream&gt;</span>
+
+<span class="token type">int</span> <span class="token function">main</span><span class="token punctuation">()</span> <span class="token punctuation">{</span>
+    <span class="token type">int</span> <span class="token variable">score</span> <span class="token operator">=</span> <span class="token number">100</span><span class="token punctuation">;</span>
+    <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"The score is: "</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">score</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><button class="copy-btn">Copy</button></pre>
+
+            <h3>Change its value</h3>
+            <pre><code class="language-cpp"><span class="token type">int</span> <span class="token variable">level</span> <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"Initial level: "</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">level</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Change the value</span>
+<span class="token variable">level</span> <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+<span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">cout</span> <span class="token operator">&lt;&lt;</span> <span class="token string">"New level: "</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">level</span> <span class="token operator">&lt;&lt;</span> <span class="token variable">std</span><span class="token punctuation">::</span><span class="token variable">endl</span><span class="token punctuation">;</span>
+</code><button class="copy-btn">Copy</button></pre>
+            
+            <h3>Delete variable declaration</h3>
+            <p>In C++, you don't manually "delete" a variable declaration. Variables are automatically created when the program enters their scope (e.g., inside a function) and destroyed when the program leaves that scope. This is called the variable's <strong>lifetime</strong>. The concept of manual memory deletion with `delete` applies to dynamically allocated memory, which is a more advanced topic.</p>
+        </section>
+    </main>
+
+    <button id="back-to-top" title="Go to top">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>
